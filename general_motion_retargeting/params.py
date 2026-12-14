@@ -30,7 +30,7 @@ ROBOT_XML_DICT = {
     "x3_f2": ASSET_ROOT / "f2" / "scene_f1_1.xml",
     "x3_f2_waiguan": ASSET_ROOT / "F2_ZZ1_waiguan" / "x3_f2_14dof.xml",
     "f3": ASSET_ROOT / "f3" / "scene_f3.xml",
-    "f4": ASSET_ROOT / "f4" / "scene_f4.xml",
+    "f4": ASSET_ROOT / "f4" / "scene_F4.xml",
     "moya_lower": ASSET_ROOT / "MoyaF4.1" / "MoyaF4.1_scene_lower.xml",
 
 }

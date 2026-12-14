@@ -1,0 +1,307 @@
+{
+    "robot_root_name": "pelvis",
+    "human_root_name": "Hips",
+    "ground_height": 0.0,
+    "human_height_assumption": 1.75,
+    "use_ik_match_table1": true,
+    "use_ik_match_table2": false,
+    "human_scale_table": {
+        "Hips": 0.91,
+        "LeftUpLeg": 0.9,
+        "LeftLeg": 0.84,
+        "LeftFootMod": 0.91,
+        "RightUpLeg": 0.9,
+        "RightLeg": 0.84,
+        "RightFootMod": 0.91,
+        "Spine2": 0.91,
+        "LeftArm": 0.84,
+        "LeftForeArm": 0.8,
+        "LeftHand": 0.93,
+        "RightArm": 0.84,
+        "RightForeArm": 0.8,
+        "RightHand": 0.93
+    },
+    "ik_match_table1": {
+        "pelvis": [
+            "Hips",
+            60,
+            25,
+            [
+                0.0,
+                0.0,
+                -0.02579258
+            ],
+            [
+                0.705047631,
+                -0.053924374,
+                0.07414403,
+                0.703208833
+            ]
+        ],
+        "left_hip_yaw_link": [
+            "LeftUpLeg",
+            0,
+            10,
+            [
+                0.0,
+                0.0,
+                0.0
+            ],
+            [
+                0.707106781,
+                0.0,
+                -0.0,
+                0.707106781
+            ]
+        ],
+        "left_knee_link": [
+            "LeftLeg",
+            15,
+            8,
+            [
+                0.00866876,
+                0.02351718,
+                -0.02579187
+            ],
+            [
+                0.707106781,
+                0.0,
+                -0.0,
+                0.707106781
+            ]
+        ],
+        "left_ankle_roll_link": [
+            "LeftFootMod",
+            250,
+            40,
+            [
+                0.00576735,
+                0.01960556,
+                -0.01973808
+            ],
+            [
+                0.687544957,
+                -0.015542212,
+                -0.023575248,
+                0.725592571
+            ]
+        ],
+        "right_hip_yaw_link": [
+            "RightUpLeg",
+            0,
+            10,
+            [
+                0.0,
+                0.0,
+                0.0
+            ],
+            [
+                0.707106781,
+                0.0,
+                0.0,
+                0.707106781
+            ]
+        ],
+        "right_knee_link": [
+            "RightLeg",
+            15,
+            8,
+            [
+                0.00779843,
+                -0.02129775,
+                -0.03034156
+            ],
+            [
+                0.707106781,
+                0.0,
+                -0.0,
+                0.707106781
+            ]
+        ],
+        "right_ankle_roll_link": [
+            "RightFootMod",
+            250,
+            40,
+            [
+                0.00224612,
+                -0.01798512,
+                -0.02432949
+            ],
+            [
+                0.664310308,
+                -0.015819165,
+                -0.005020363,
+                0.747272618
+            ]
+        ],
+        "torso_link": [
+            "Spine2",
+            0,
+            15,
+            [
+                0.0,
+                0.0,
+                0.0
+            ],
+            [
+                0.688973948,
+                0.020322934,
+                -0.005475044,
+                0.724480435
+            ]
+        ],
+        "left_shoulder_yaw_link": [
+            "LeftArm",
+            0,
+            8,
+            [
+                0.0,
+                0.0,
+                0.0
+            ],
+            [
+                0.615972022,
+                0.45255466,
+                0.477369123,
+                0.433464494
+            ]
+        ],
+        "left_elbow_link": [
+            "LeftForeArm",
+            15,
+            5,
+            [
+                0.0,
+                -0.0,
+                0.0
+            ],
+            [
+                0.099985688,
+                -0.010580455,
+                0.668070174,
+                0.73727414
+            ]
+        ],
+        "left_wrist_pitch_link": [
+            "LeftHand",
+            40,
+            0,
+            [
+                0.0,
+                -0.0,
+                0.0
+            ],
+            [
+                0.178791587,
+                -0.124571367,
+                0.710525756,
+                0.669080484
+            ]
+        ],
+        "right_shoulder_yaw_link": [
+            "RightArm",
+            0,
+            8,
+            [
+                0.0,
+                0.0,
+                0.0
+            ],
+            [
+                0.439271659,
+                -0.448462644,
+                -0.414395358,
+                0.658937139
+            ]
+        ],
+        "right_elbow_link": [
+            "RightForeArm",
+            15,
+            5,
+            [
+                0.0,
+                0.0,
+                0.0
+            ],
+            [
+                0.793595262,
+                -0.588579268,
+                0.086399477,
+                0.12773463
+            ]
+        ],
+        "right_wrist_pitch_link": [
+            "RightHand",
+            40,
+            0,
+            [
+                0.0,
+                0.0,
+                0.0
+            ],
+            [
+                0.708654926,
+                -0.681271094,
+                0.139990078,
+                0.118662
+            ]
+        ]
+    },
+    "ik_match_table2": {},
+    "_calibration": {
+        "source_motion": "I11.bvh",
+        "source_frame": 0,
+        "validation_motions": [
+            "I11.bvh",
+            "I12.bvh",
+            "I15.bvh",
+            "I16.bvh"
+        ],
+        "robot_model": "assets/f4/scene_F4.xml",
+        "robot_reference_joint_positions_rad": {
+            "left_hip_pitch_joint": 0.06082434,
+            "left_hip_roll_joint": 0.08508694,
+            "left_hip_yaw_joint": 0.16442846,
+            "left_knee_joint": 0.125778898,
+            "left_ankle_pitch_joint": -0.172080503,
+            "left_ankle_roll_joint": -0.093770478,
+            "right_hip_pitch_joint": -0.014987816,
+            "right_hip_roll_joint": -0.105412834,
+            "right_hip_yaw_joint": -0.108064203,
+            "right_knee_joint": 0.191186857,
+            "right_ankle_pitch_joint": -0.16479681,
+            "right_ankle_roll_joint": 0.103158641,
+            "waist_roll_joint": 0.0,
+            "waist_yaw_joint": 0.0,
+            "left_shoulder_pitch_joint": -0.1,
+            "left_shoulder_roll_joint": 1.4,
+            "left_shoulder_yaw_joint": 0.0,
+            "left_elbow_joint": 1.32,
+            "left_wrist_roll_joint": 0.0,
+            "left_wrist_yaw_joint": 0.0,
+            "left_wrist_pitch_joint": 0.0,
+            "right_shoulder_pitch_joint": -0.1,
+            "right_shoulder_roll_joint": -1.4,
+            "right_shoulder_yaw_joint": 0.0,
+            "right_elbow_joint": 1.32,
+            "right_wrist_roll_joint": 0.0,
+            "right_wrist_yaw_joint": 0.0,
+            "right_wrist_pitch_joint": 0.0
+        },
+        "note": "F4 body-frame calibration from HOLD I11 reference pose. Meter units and Z-up; preserve source elevation changes. Foot offsets use the F4 sole geometry; static IK does not enforce contact with an inferred terrain.",
+        "hand_clearance_tuning": {
+            "motions": [
+                "I11.bvh",
+                "I12.bvh",
+                "I15.bvh",
+                "I16.bvh"
+            ],
+            "forearm_position_offsets_removed": true,
+            "hand_position_offsets_removed": true,
+            "hand_scale": 0.93,
+            "wrist_orientation_cost": 0,
+            "note": "Remove large rotating T-pose position corrections. Keep wrist position tracking; do not force the reference-calibrated wrist orientation, which folded the robot fingers into its hips and legs. Preserve the lower-body calibration.",
+            "validation_scope": "I11: all 1504 frames checked against non-adjacent body meshes; minimum hand clearance 0.0021578 m. I12 also improves. I15 and I16 require separate tuning; shared-configuration shoulder discontinuities remain."
+        }
+    }
+}

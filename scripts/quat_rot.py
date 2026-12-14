@@ -52,10 +52,7 @@ if __name__ == "__main__":
     # if len(q_in) != 4:
     #     raise ValueError("Need 4 numbers: w x y z")
     q_in = list([
-        0.5,
-        -0.5,
-        -0.5,
-        -0.5
+        -0.43398520, 0.57940296, 0.42567790, 0.54290642
             ])
     # q_in = list([0.7071,    0.0,     0.0, 0.7071])
     # q_in = list([1,  0,  0,  0])
